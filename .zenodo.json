@@ -1,0 +1,34 @@
+{
+  "upload_type": "software",
+  "title": "InsightPilot: a self-refreshing dashboard that separates rate effects from mix effects",
+  "description": "<p>A dashboard that explains <em>why</em> a rate moved rather than only that it moved. A change in an overall rate is decomposed into a rate effect (behaviour changed inside each segment) and a mix effect (the composition of segments changed), using a Kitagawa decomposition, which closes exactly and leaves no residual.</p><p>The dashboard rebuilds itself weekly: a scheduled Python job queries BigQuery for counts at a weekly grain, injects the rows into a single self-contained HTML file, and publishes that file to Cloud Storage. There is no server, no BI licence and no build step, and the running cost is under one US dollar a year.</p><p>The query returns counts rather than rates, so every rate is derived at display time and filtering never averages an average. A measured return-lag guard drops the most recent weeks from both comparison windows to avoid censoring bias. The job dry-runs every query against a cost ceiling and refuses to run on a zero-byte estimate, which is how BigQuery reports a multi-statement script and which would otherwise disable the ceiling silently.</p><p>The implementation is generic: any query returning a period bucket, two dimensions, a numerator and a denominator works unchanged.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Poreddy, Sai Saketh Reddy"
+    }
+  ],
+  "keywords": [
+    "rate-mix decomposition",
+    "Kitagawa decomposition",
+    "BigQuery",
+    "Google Cloud Platform",
+    "analytics engineering",
+    "data visualization",
+    "reproducible dashboards",
+    "cost-aware data pipelines"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1080/01621459.1955.10501299",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://dev.to/sakethmittu18/how-can-we-build-a-self-refreshing-dashboard-on-google-cloud-for-1-3eh7",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
