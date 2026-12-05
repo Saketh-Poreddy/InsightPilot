@@ -1,5 +1,6 @@
 # InsightPilot
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24852630.svg)](https://doi.org/10.5281/zenodo.24852630)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![Live dashboard](https://img.shields.io/badge/demo-live-brightgreen.svg)](https://storage.googleapis.com/insightspilot-ai/Article_Insights_AI.html)
@@ -481,8 +482,20 @@ success is not investigated.
 
 ## Citation
 
-Citation metadata is in [`CITATION.cff`](CITATION.cff), which GitHub renders as
-a *Cite this repository* option in the sidebar.
+This software is archived on Zenodo and has a DOI:
+
+> Poreddy, S. S. R. (2026). *InsightPilot: a self-refreshing dashboard that
+> separates rate effects from mix effects* (v1.0.0). Zenodo.
+> https://doi.org/10.5281/zenodo.24852630
+
+That is the **concept DOI**, which always resolves to the most recent release.
+To pin a specific version instead, cite
+[10.5281/zenodo.24852631](https://doi.org/10.5281/zenodo.24852631), which is
+`v1.0.0` and will not change.
+
+Machine-readable metadata is in [`CITATION.cff`](CITATION.cff), which GitHub
+renders as a *Cite this repository* option in the sidebar, and in
+[`.zenodo.json`](.zenodo.json), which Zenodo reads when archiving a release.
 
 To cite the *method* rather than this implementation, cite Kitagawa directly:
 
